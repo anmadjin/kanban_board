@@ -1,0 +1,87 @@
+.column {
+  background: #ebecf0;
+  border-radius: 8px;
+  padding: 12px 12px 10px 12px;
+  min-width: 282px;
+  max-width: 282px;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  height: auto;
+  min-height: 100px;
+  flex-shrink: 0;
+  max-height: 600px;
+}
+
+.columnTitle {
+  font-size: 18px;
+  font-weight: 400;
+  color: #000000;
+  margin-bottom: 15px;
+  padding-left: 0;
+}
+
+.taskListWrapper {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  padding-right: 0;
+  position: relative;
+  margin-right: -12px;
+  padding-right: 12px;
+}
+
+.taskListWrapper::-webkit-scrollbar {
+  width: 12px;
+  background: #ffffff;
+  border-radius: 6px;
+}
+
+.taskListWrapper::-webkit-scrollbar-track {
+  background: #ffffff;
+  border-radius: 6px;
+  border: none;
+}
+
+.taskListWrapper::-webkit-scrollbar-thumb {
+  background: #cbcbcb;
+  border-radius: 6px;
+  min-height: 52px;
+  border: none;
+}
+
+.taskListWrapper::-webkit-scrollbar-thumb:hover {
+  background: #a8a8a8;
+}
+
+.taskListWrapper::-webkit-scrollbar-corner {
+  background: transparent !important;
+}
+
+.taskListWrapper {
+  scrollbar-width: thin;
+  scrollbar-color: #cbcbcb #ffffff;
+}
+
+.taskList {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  flex: 1;
+}
+
+@media (max-width: 768px) {
+  .column {
+    min-width: 100%;
+    max-width: 100%;
+    min-height: 200px;
+    max-height: 400px;
+  }
+  .taskListWrapper {
+    margin-right: -8px;
+    padding-right: 8px;
+  }
+  .taskListWrapper::-webkit-scrollbar {
+    width: 8px;
+  }
+}
